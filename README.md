@@ -1,5 +1,7 @@
 # QREC-MRT supplementary reproducibility package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25601400.svg)](https://doi.org/10.5281/zenodo.25601400)
+
 Accompanies the manuscript by Dr Reji Kurien Thomas, **Multiscale Quantum–Classical Investigation of Geographically Remote Material Conditioning Using QREC-MRT: Spatial Coupling, Collective Dynamics, Metastability and Experimental Characterisation**.
 
 The package distinguishes the conventional electromagnetic reference model from the geographically remote, non-contact QREC-MRT application described in the manuscript. Model predictions concern the selected conventional coupling channel; the illustrative distances in Figure 6 are not limits on the operational range of QREC-MRT. The reported QREC-MRT configuration identifies targets by photographs and geographical coordinates (latitude and longitude), without contact, treatment equipment or added substances at the target site. Laboratory measurements and author-derived analyses are identified separately.
