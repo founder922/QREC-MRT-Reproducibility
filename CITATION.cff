@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite it as follows."
+title: "QREC-MRT: Quantum-Classical Reference Models and Experimental Characterisation of Geographically Remote Material Conditioning"
+authors:
+  - family-names: "Thomas"
+    given-names: "Reji Kurien"
+version: "1.0.0"
+repository-code: "https://github.com/founder922/QREC-MRT-Reproducibility"
+keywords:
+  - QREC-MRT
+  - Remote material conditioning
+  - Molecular resonance
+  - Quantum-classical modelling
+  - Carbonaceous materials
+  - X-ray diffraction
+  - Scientific reproducibility
