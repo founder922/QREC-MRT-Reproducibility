@@ -1,0 +1,60 @@
+{
+ "amorph": {
+  "ctl_min": 40.0,
+  "ctl_max": 44.0,
+  "ctl_spread": 4.0,
+  "trt_min": 37.0,
+  "trt_max": 44.0,
+  "max_dev_from_ctl_range": 3.0
+ },
+ "kaol": {
+  "ctl_min": 46.0,
+  "ctl_max": 49.0,
+  "ctl_spread": 3.0,
+  "trt_min": 46.0,
+  "trt_max": 52.0,
+  "max_dev_from_ctl_range": 3.0
+ },
+ "qtz": {
+  "ctl_min": 10.0,
+  "ctl_max": 11.0,
+  "ctl_spread": 1.0,
+  "trt_min": 10.0,
+  "trt_max": 11.0,
+  "max_dev_from_ctl_range": 0
+ },
+ "d001_A": {
+  "ctl_min": 7.16284,
+  "ctl_max": 7.17829,
+  "ctl_spread": 0.0154,
+  "trt_min": 7.1499,
+  "trt_max": 7.16534,
+  "max_dev_from_ctl_range": 0.0129
+ },
+ "L_kaol001_nm": {
+  "ctl_min": 43.3,
+  "ctl_max": 48.1,
+  "ctl_spread": 4.8,
+  "trt_min": 41.3,
+  "trt_max": 46.6,
+  "max_dev_from_ctl_range": 2.0
+ },
+ "L_kaol25_nm": {
+  "ctl_min": 40.8,
+  "ctl_max": 41.2,
+  "ctl_spread": 0.4,
+  "trt_min": 40.4,
+  "trt_max": 42.3,
+  "max_dev_from_ctl_range": 1.1
+ },
+ "L_qtz_nm": {
+  "ctl_min": 68.2,
+  "ctl_max": 71.2,
+  "ctl_spread": 3.0,
+  "trt_min": 62.5,
+  "trt_max": 71.1,
+  "max_dev_from_ctl_range": 5.7
+ },
+ "two_theta_d001_deg": 12.356,
+ "d_per_step_A": 0.011
+}

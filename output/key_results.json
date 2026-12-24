@@ -1,0 +1,197 @@
+{
+ "eps_correlation_700_1800": {
+  "bituminous-anthracite": 0.414,
+  "bituminous-biochar": 0.641,
+  "anthracite-biochar": 0.821
+ },
+ "dispersive_pull_at_1700_cm-1": {
+  "g/gamma=0.05": {
+   "bituminous": 0.116,
+   "anthracite": 0.053,
+   "biochar": 0.215
+  },
+  "g/gamma=2.0": {
+   "bituminous": 102.226,
+   "anthracite": 55.573,
+   "biochar": 159.942
+  }
+ },
+ "eps_correlation_montecarlo_median_95": {
+  "bituminous-anthracite": [
+   0.37,
+   -0.01,
+   0.71
+  ],
+  "bituminous-biochar": [
+   0.55,
+   0.12,
+   0.8
+  ],
+  "anthracite-biochar": [
+   0.76,
+   0.48,
+   0.9
+  ]
+ },
+ "n_th_300K": {
+  "2920": 8.28e-07,
+  "1600": 0.000465,
+  "800": 0.022,
+  "200": 0.621,
+  "33.356": 5.76,
+  "0.33356": 625.0,
+  "0.00033356": 625000.0
+ },
+ "g_over_gamma_1mm_muA1e6": 9.27e-09,
+ "quasistatic_r_q_um_300K": {
+  "1600": 2.752,
+  "2920": 1.667
+ },
+ "quasistatic_max_rq_over_lambda_nominal": 0.513,
+ "quasistatic_max_rq_over_lambda_admissible": 1.623,
+ "quasistatic_nu_where_rq_1mm_300K_nominal_cm-1": 0.385,
+ "quasistatic_nu_where_rq_1mm_300K_worstcase_cm-1": 2.16,
+ "EN_threshold_g_over_gamma": {
+  "0": 0.178,
+  "0.003": 0.178,
+  "0.01": 0.316,
+  "0.03": 0.316,
+  "0.1": 0.562,
+  "0.3": 1.78,
+  "1.0": 3.16
+ },
+ "eta_lindblad_vs_C_over_1pC": {
+  "0.05": [
+   0.009901,
+   0.009901
+  ],
+  "0.2": [
+   0.137931,
+   0.137931
+  ],
+  "0.5": [
+   0.5,
+   0.5
+  ],
+  "1": [
+   0.8,
+   0.8
+  ],
+  "2": [
+   0.941176,
+   0.941176
+  ]
+ },
+ "heat_current": {
+  "cases": 40,
+  "reversals": 0,
+  "max_abs_deviation": 0.00145
+ },
+ "bistable_window_D2": [
+  0.4919,
+  1.3599
+ ],
+ "cusp": {
+  "D": 0.86603,
+  "x": 0.57735,
+  "y": 0.19245
+ },
+ "kerr_scaled_occupation_y0.5": {
+  "1.0": 0.164,
+  "0.2": 0.136,
+  "0.05": 0.134
+ },
+ "liouvillian_gap": {
+  "chi": [
+   1.0,
+   0.5,
+   0.33,
+   0.25,
+   0.2,
+   0.15,
+   0.12,
+   0.1,
+   0.08,
+   0.065,
+   0.055
+  ],
+  "gap": [
+   0.18537,
+   0.067484,
+   0.028817,
+   0.013787,
+   0.0066523,
+   0.0020602,
+   0.00066495,
+   0.00022317,
+   4.6513e-05,
+   8.3063e-06,
+   1.6627e-06
+  ],
+  "fit_slope": -0.628,
+  "fit_intercept": -2.0195,
+  "chi_for_1s_switching_at_kappa1e13": 0.0225
+ },
+ "g2_zero_delay": {
+  "0": {
+   "0.001": 1.0,
+   "1.0": 0.502,
+   "10.0": 0.01,
+   "31.6": 0.001
+  },
+  "0.01": {
+   "0.001": 1.75,
+   "1.0": 1.472,
+   "10.0": 1.051,
+   "31.6": 1.04
+  },
+  "0.1": {
+   "0.001": 1.992,
+   "1.0": 1.933,
+   "10.0": 1.891,
+   "31.6": 1.89
+  },
+  "1.0": {
+   "0.001": 1.99,
+   "1.0": 1.988,
+   "10.0": 1.989,
+   "31.6": 1.99
+  }
+ },
+ "collective_kerr_over_gamma": 1.64e-12,
+ "gap_speedup_nth0.1_chi0.1": 6.97,
+ "Cq_at_EN_threshold": {
+  "0": 0.127,
+  "0.003": 0.126,
+  "0.01": 0.395,
+  "0.03": 0.388,
+  "0.1": 1.149,
+  "0.3": 9.749,
+  "1.0": 19.971
+ },
+ "quasistatic_entanglement_radius_over_rq": 1.412,
+ "quasistatic_max_entanglement_radius_over_lambda": 2.29,
+ "quasistatic_factor_rq_to_1mm_at_1600": 363.3,
+ "quasistatic_N_increase_needed_for_1mm": 2300000000000000.0,
+ "quasistatic_muA_increase_needed_for_1mm": 48000000.0,
+ "quasistatic_rq_over_lambda2pi_300K_range_above_30cm-1": [
+  1.02,
+  3.22
+ ],
+ "quasistatic_rq_over_lambda2pi_at_0.3cm-1": 0.22,
+ "quasistatic_nu_where_rq_1cm_300K_nominal_cm-1": 0.0122,
+ "quasistatic_cooperativity_C": {
+  "1e-06": 344.0,
+  "1e-05": 0.000344,
+  "0.001": 3.44e-16
+ },
+ "geometric_fraction_1cm2_at_5cm": 0.00318,
+ "energy_1W_1h_J": 11.5,
+ "dT_10g_K": 1.15,
+ "quasistatic_dispersive_shift_cm-1": {
+  "1mm": 2.84e-15,
+  "1cm": 2.84e-21
+ },
+ "quasistatic_r_detectable_shift_um": 5.52,
+ "relaxation_time_ps": 0.088
+}
